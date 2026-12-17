@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#14532d">
+  <meta name="description" content="Order food from your campus canteen.">
+  <title>Campus Canteen</title>
+  <link rel="manifest" href="manifest.json">
+  <link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div><p class="eyebrow">YOUR CAMPUS, YOUR CANTEEN</p><h1>Campus Canteen 🍽️</h1></div>
+    <button id="installBtn" class="install-btn" hidden>Install app</button>
+  </header>
+  <main>
+    <section class="welcome">
+      <div><h2>Good food. Less waiting.</h2><p>Choose your favourites and place your order.</p></div>
+      <span class="status" id="connectionStatus">Checking connection…</span>
+    </section>
+    <section class="layout">
+      <div>
+        <div class="section-heading"><h2>Today's menu</h2><span>Freshly prepared</span></div>
+        <div id="menu" class="menu-grid"></div>
+      </div>
+      <aside class="cart">
+        <h2>Your cart <span id="cartCount" class="count">0</span></h2>
+        <div id="cartItems"><p class="empty">Your cart is empty.</p></div>
+        <div class="total"><span>Total</span><strong id="total">₹0</strong></div>
+        <button id="orderBtn" class="primary" disabled>Place order</button>
+        <p class="small">Demo app: orders are saved on this device only.</p>
+      </aside>
+    </section>
+    <section class="orders">
+      <div class="section-heading"><h2>Recent orders</h2><span>Saved on this device</span></div>
+      <div id="orderHistory" class="history"><p class="empty">No orders yet.</p></div>
+    </section>
+  </main>
+  <footer>Campus Canteen PWA · Built with HTML, CSS and JavaScript</footer>
+  <div id="toast" role="status" aria-live="polite"></div>
+  <script src="app.js"></script>
+</body>
+</html>

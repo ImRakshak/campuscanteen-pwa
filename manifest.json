@@ -1,0 +1,13 @@
+{
+  "name": "Campus Canteen",
+  "short_name": "Canteen",
+  "description": "Order your favourite campus canteen food.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f5f7f2",
+  "theme_color": "#14532d",
+  "icons": [
+    {"src":"icons/icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}
+  ]
+}
